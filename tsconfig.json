@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Environment Settings
+    "module": "esnext",              // ✅ use esnext for React builds
+    "target": "esnext",              // modern JS output
+    "lib": ["dom", "dom.iterable", "esnext"], // ✅ DOM APIs included
+    "allowJs": true,                 // allow importing .js files if needed
+    "resolveJsonModule": true,       // allow importing .json
+    "esModuleInterop": true,         // ✅ commonjs/esm interop
+    "moduleResolution": "node",      // ✅ fixes import resolution for CRA/Vite
+    "jsx": "react-jsx",              // React 17+ JSX transform
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Style Options
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
